@@ -3,19 +3,21 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "twilio-sdk"
-description = "Twilio API"
-version = "1.0.0"
+description = "Unofficial Python SDK for the Twilio Accounts API, generated and maintained by APIMatic. Not affiliated with Twilio."
+version = "1.0.1"
 readme = "README.md"
 keywords = []
 dependencies = ["apimatic-core~=0.2.0, >= 0.2.24", "apimatic-core-interfaces~=0.1.0, >= 0.1.8", "apimatic-requests-client-adapter~=0.1.0, >= 0.1.10", "python-dotenv>=0.21, <2.0"]
 classifiers = []
 requires-python = ">=3.7"
 [[project.authors]]
-name = "Twilio Developers"
+name = "APIMatic"
 email = "sohail.shahbaz@apimatic.io"
 
 [project.urls]
-Documentation = "https://www.twilio.com/docs"
+Homepage = "https://github.com/apimatic/twilio-python-sdk"
+Repository = "https://github.com/apimatic/twilio-python-sdk"
+Issues = "https://github.com/apimatic/twilio-python-sdk/issues"
 [project.optional-dependencies]
 testutils = ["pytest>=7.2.2"]
 [tool]
