@@ -1,9 +1,11 @@
 
 # Getting Started with Twilio - Accounts
 
+> **This is an unofficial SDK.** It is generated and maintained by [APIMatic](https://www.apimatic.io), not by Twilio, and is not affiliated with, endorsed by, or supported by Twilio. For Twilio's official Python library, see the [`twilio`](https://pypi.org/project/twilio/) package.
+
 ## Introduction
 
-This is the public Twilio REST API.
+This SDK is a client for the public Twilio REST API (Accounts).
 
 ## Install the Package
 
@@ -11,15 +13,15 @@ The package is compatible with Python versions `3.7+`.
 Install the package from PyPi using the following pip command:
 
 ```bash
-pip install twilio-sdk==1.0.0
+pip install twilio-sdk==1.0.1
 ```
 
 You can also view the package at:
-https://pypi.python.org/pypi/twilio-sdk/1.0.0
+https://pypi.python.org/pypi/twilio-sdk/1.0.1
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
@@ -33,9 +35,9 @@ The following parameters are configurable for the API Client:
 | backoff_factor | `float` | A backoff factor to apply between attempts after the second try. <br> **Default: 2** |
 | retry_statuses | `Array of int` | The http statuses on which retry is to be done. <br> **Default: [408, 413, 429, 500, 502, 503, 504, 521, 522, 524]** |
 | retry_methods | `Array of string` | The http methods on which retry is to be done. <br> **Default: ["GET", "PUT"]** |
-| proxy_settings | [`ProxySettings`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/proxy-settings.md) | Optional proxy configuration to route HTTP requests through a proxy server. |
-| logging_configuration | [`LoggingConfiguration`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/logging-configuration.md) | The SDK logging configuration for API calls |
-| basic_auth_credentials | [`BasicAuthCredentials`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/auth/basic-authentication.md) | The credential object for Basic Authentication |
+| proxy_settings | [`ProxySettings`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/proxy-settings.md) | Optional proxy configuration to route HTTP requests through a proxy server. |
+| logging_configuration | [`LoggingConfiguration`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/logging-configuration.md) | The SDK logging configuration for API calls |
+| basic_auth_credentials | [`BasicAuthCredentials`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/auth/basic-authentication.md) | The credential object for Basic Authentication |
 
 The API client can be initialized as follows:
 
@@ -78,46 +80,46 @@ from twilioaccounts.twilioaccounts_client import TwilioaccountsClient
 client = TwilioaccountsClient.from_environment(dotenv_path='/path/to/.env')
 ```
 
-See the [Environment-Based Client Initialization](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/environment-based-client-initialization.md) section for details.
+See the [Environment-Based Client Initialization](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/environment-based-client-initialization.md) section for details.
 
 ## Authorization
 
 This API uses the following authentication schemes.
 
-* [`accountSid_authToken (Basic Authentication)`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/auth/basic-authentication.md)
+* [`accountSid_authToken (Basic Authentication)`](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/auth/basic-authentication.md)
 
 ## List of APIs
 
-* [Accounts V1 Auth Token Promotion](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-auth-token-promotion.md)
-* [Accounts V1 Aws](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-aws.md)
-* [Accounts V1 Bulk Consents](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-bulk-consents.md)
-* [Accounts V1 Bulk Contacts](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-bulk-contacts.md)
-* [Accounts V1 Messaging Geopermissions](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-messaging-geopermissions.md)
-* [Accounts V1 Public Key](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-public-key.md)
-* [Accounts V1 Safelist](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-safelist.md)
-* [Accounts V1 Secondary Auth Token](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/controllers/accounts-v1-secondary-auth-token.md)
+* [Accounts V1 Auth Token Promotion](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-auth-token-promotion.md)
+* [Accounts V1 Aws](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-aws.md)
+* [Accounts V1 Bulk Consents](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-bulk-consents.md)
+* [Accounts V1 Bulk Contacts](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-bulk-contacts.md)
+* [Accounts V1 Messaging Geopermissions](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-messaging-geopermissions.md)
+* [Accounts V1 Public Key](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-public-key.md)
+* [Accounts V1 Safelist](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-safelist.md)
+* [Accounts V1 Secondary Auth Token](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/controllers/accounts-v1-secondary-auth-token.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [ProxySettings](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/proxy-settings.md)
-* [Environment-Based Client Initialization](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/environment-based-client-initialization.md)
-* [AbstractLogger](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/abstract-logger.md)
-* [LoggingConfiguration](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/logging-configuration.md)
-* [RequestLoggingConfiguration](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/request-logging-configuration.md)
-* [ResponseLoggingConfiguration](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/response-logging-configuration.md)
+* [ProxySettings](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/proxy-settings.md)
+* [Environment-Based Client Initialization](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/environment-based-client-initialization.md)
+* [AbstractLogger](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/abstract-logger.md)
+* [LoggingConfiguration](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/logging-configuration.md)
+* [RequestLoggingConfiguration](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/request-logging-configuration.md)
+* [ResponseLoggingConfiguration](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/response-logging-configuration.md)
 
 ### HTTP
 
-* [HttpResponse](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/http-response.md)
-* [HttpRequest](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/http-request.md)
+* [HttpResponse](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/http-response.md)
+* [HttpRequest](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/http-request.md)
 
 ### Utilities
 
-* [ApiResponse](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/api-response.md)
-* [ApiHelper](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/api-helper.md)
-* [HttpDateTime](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/http-date-time.md)
-* [RFC3339DateTime](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/rfc3339-date-time.md)
-* [UnixDateTime](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.0/doc/unix-date-time.md)
+* [ApiResponse](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/api-response.md)
+* [ApiHelper](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/api-helper.md)
+* [HttpDateTime](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/http-date-time.md)
+* [RFC3339DateTime](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/rfc3339-date-time.md)
+* [UnixDateTime](https://www.github.com/apimatic/twilio-python-sdk/tree/1.0.1/doc/unix-date-time.md)
 
